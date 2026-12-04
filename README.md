@@ -1,58 +1,84 @@
-<a href="https://dev.to/iamshubhamg">
-  <img src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" alt="Shubham Giri's DEV Profile" height="40" width="40">
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00FFC6&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B+I'm+Shubham+Giri;Senior+Consultant+%28Technical%29+%40+Value+Creed;I+engineer+Salesforce+%2B+Allegro+ETRM+systems;Apex+%26+Flow+automation+%2B+.NET+integrations+data+traders+can+trust" alt="Typing SVG" />
 
-[![ForTheBadge built-with-love](https://madewithlove.now.sh/af?heart=true&template=for-the-badge&text=India)](https://GitHub.com/iamshubhamg/) 
+<a href="https://shubhamgiri.web.app"><img src="https://img.shields.io/badge/Portfolio-shubhamgiri.web.app-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/shubham-giri-linked/"><img src="https://img.shields.io/badge/LinkedIn-Shubham%20Giri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://dev.to/iamshubhamg"><img src="https://img.shields.io/badge/DEV-iamshubhamg-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV" /></a>
+<a href="https://leetcode.com/iamshubhamg/"><img src="https://img.shields.io/badge/LeetCode-iamshubhamg-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 
-<!--/*[![forthebadge](https://forthebadge.com/images/badges/winter-is-coming.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/makes-people-smile.svg)(https://forthebadge.com)*/ -->
+</div>
 
+---
 
-### Hi I'm Shubham <img src="https://github.com/iamshubhamg/iamshubhamg/blob/master/Assests/Hi.gif" width="22">
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
-A Technical Consultant in Value Creed LLP’s Commodity Trading and Risk Management practice. I started working on ETRM and handling various clients' problems and tasks, and bugs during my training and working for Value Creed Worked on user-friendly and optimized solutions in the Allegro application to automate and improve business processes.  At Value Creed, I have been working on the design, development, and implementation of the Allegro/ Horizon product which helps to automate the business processes, manage the risk to the market and make complex trading decisions. I worked as a technical expert to develop customizations in CTRM applications. Having a deep understanding of the Energy trade life cycle and carrying a profound knowledge of Business Requirement gathering, Solution Designing, GAP Analysis, Support, and Testing. ​🎀
+## 👨‍💻 About
 
-[![Linkedin Badge](https://img.shields.io/badge/-iamshubhamg-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/iamshubhamg/)](https://www.linkedin.com/in/iamshubhamg/)  [![MAIL Badge](https://img.shields.io/badge/-shubhamgiri2000office@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:shubhamgiri2000office@gmail.com)](mailto:shubhamgiri2000office@gmail.com)
-<img align="center" src="https://github-profile-trophy.vercel.app/?username=iamshubhamg&rank=AA,B,AAA,A,C&theme=onedark&count_private=true" />
+Senior Consultant (Technical) at **Value Creed**, Hyderabad, India. I engineer Salesforce solutions, Allegro ETRM systems, Apex and Flow automation, and .NET integrations. Open to **Salesforce** and **ETRM** work.
 
-### Pleased to meet you <img src="https://camo.githubusercontent.com/7bf64c0124cdd39d5abc7bc192debd43dd4aae6c/68747470733a2f2f656d6f6a69732e736c61636b6d6f6a69732e636f6d2f656d6f6a69732f696d616765732f313533313834393433302f343234362f626c6f622d73756e676c61737365732e6769663f31353331383439343330" width="29px">
+<div align="center">
 
-- 🔭 I’m currently working on <b>.NET Framework</b>
-- 🌱 I’m currently learning <b>C#</b>
-- 👯 I’m looking to collaborate on <b>Projects on ETRM/CTRM </b>
-- 🤔 I’m looking for help with <b>ETRM Business</b>
-- 💬 Ask me about <b>Anything</b>
-- 😄 Pronouns:<b>He/him</b>
-- ⚡ Fun fact: <b>I ❤️ 😻s</b>
+| 5+ | 80+ | 75% | 3 |
+| :---: | :---: | :---: | :---: |
+| **Years** building enterprise systems | **Solutions shipped** for one CTRM client | **Faster** trade report after SQL redesign | **Company awards** in three years |
 
-## Languages and Tools : <img src="https://camo.githubusercontent.com/40dff491d4e8123af55298ef908faedb66c463e5/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f57556c706c634d704f43456d5447427442572f67697068792e676966" width="39px">
-<code><img height="30" src="https://github.com/iamshubhamg/iamshubhamg/blob/master/Assests/the-c-programming-language-computer-programming-png-1600x1600px-c-programming-language-png-820_819.jpg"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="50" src="https://raw.githubusercontent.com/iamshubhamg/iamshubhamg/master/Assests/Csharp_Logo.png"></code>
-<code><img height="40" src="https://github.com/iamshubhamg/iamshubhamg/blob/master/Assests/NET_Core_Logo.svg.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png"></code>
-<code><img height="30" src="https://cloud.google.com/images/social-icon-google-cloud-1200-630.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/linux/linux.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png"></code>
-<code><img height="30" src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Visual_Studio_Code_1.18_icon.svg"></code>
-<code><img height="30" src="https://github.com/iamshubhamg/iamshubhamg/blob/master/Assests/5f2ffc928c1d2.png"></code>
-<code><img height="30" src="https://www.qwiklabs.com/qwiklabs_logo_900x887.png"></code>
+</div>
 
-*NOTE: Top languages does not indicate my skill level or something like that, it's a github metric of which languages i have the most code on github, it's a new feature of [github-readme-stats]*
+---
 
-![Shubham's Github Stats](https://github-readme-stats.vercel.app/api?username=iamshubhamg&show_icons=true&theme=radical)       [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=iamshubhamg&theme=radical)](https://github.com/iamshubhamg/github-readme-stats)
+## 🎯 Expertise
 
+| Area | What I do |
+| :--- | :--- |
+| ☁️ **Salesforce development** | Apex, triggers and async Apex, Flow and Lightning automation, security model, Gearset CI/CD |
+| ⚡ **ETRM / CTRM consulting** | Allegro Horizon design, customization and support across the energy trade lifecycle |
+| 🔌 **Systems integration** | REST and SFTP integrations with vessel screening, pricing and ERP systems, plus trade importers and loaders |
+| 📊 **Data & reporting** | Advanced SQL and query optimization, SSRS and reports and dashboards |
+| 🚀 **Delivery** | Requirement gathering, solution design, GAP analysis, UAT/SIT and release management |
 
-## Find me around the web <img src="https://github.com/iamshubhamg/iamshubhamg/blob/master/Assests/Earth.gif" width="24"> :
-- Practicing Coding Skills in <a href="https://leetcode.com/iamshubhamg/">Leet Code </a>& <a href="https://www.hackerrank.com/iamshubhamg">HackerRank</a> 📹✍🏾
-- Personal Website <a href="https://iamshubhamg.github.io">Shubham Giri</a> 🏓
-- Sharing updates on <a href="https://www.linkedin.com/in/iamshubhamg/">LinkedIn</a> 💼
-- My Social Life <a href="https://www.instagram.com/shuubhaammm">Instagram</a> 💞
+---
 
-<img src="https://camo.githubusercontent.com/6ba7b982e69849c28d40e15131d5557cd65455a6/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4c6e516a7057614f4e386e68723231764e572f67697068792e676966" width="39px">  *<b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more! :)</b>*
+## 🛠️ Toolkit
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce" />
+  <img src="https://img.shields.io/badge/Apex-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Apex" />
+  <img src="https://img.shields.io/badge/Allegro%20Horizon-0B3D91?style=for-the-badge&logoColor=white" alt="Allegro Horizon" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Gearset-4B2E83?style=for-the-badge&logoColor=white" alt="Gearset" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=iamshubhamg&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamshubhamg&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=iamshubhamg&theme=onedark&no-frame=true&row=1&column=7" alt="Trophies" />
+</p>
+
+<sub>*Top languages reflect GitHub's code-volume metric, not my skill level.*</sub>
+
+---
+
+<div align="center">
+
+**`while (alive) { learn(); build(); share(); }`**
+
+<sub>Based in Hyderabad, India · Always happy to connect, so say hi! 👋</sub>
+
+</div>
